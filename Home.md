@@ -1,7 +1,7 @@
 If you need a quick and easy blur filter for your GameMaker Studio 2 project, use this one!
 It's quite fast and the intensity (radius) is fully adjustable.
 
-
+![Blur](https://i.imgur.com/CYHmYs6.png)
 
 # [Download](https://github.com/XorDev/1PassBlur/archive/main.zip)
 
